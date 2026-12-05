@@ -1,0 +1,20 @@
+{
+  "name": "nv_one_logger_training_telemetry",
+  "package": "nv-one-logger-training-telemetry",
+  "version": "1.0.0",
+  "title": "مكتبة nv_one_logger_training_telemetry — مكتبة nv_one_logger للغة APL للغة APL",
+  "description": "مكتبة nv_one_logger للغة APL. كلمات عربية للغة APL تلف حزمة nv_one_logger.",
+  "entry": "nv_one_logger_training_telemetry_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nv-one-logger-training-telemetry"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nv_one_logger_training_telemetry"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nv_one_logger_training_telemetry"
+}
