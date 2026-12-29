@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة nv_one_logger_training_telemetry للغة APL
 
 مكتبة nv_one_logger للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nv_one_logger`.
